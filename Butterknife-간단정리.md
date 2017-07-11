@@ -1,12 +1,12 @@
 멤버변수 쓰는 자리에
-@BindView 
-@BindView(R.id.lv_data_control) ListView mDataControlListView;
+<br>@BindView 
+<br>@BindView(R.id.lv_data_control) ListView mDataControlListView;
 
-@BindString
-@BindString(R.string.datacontrol_menu_1) String menu1; 
+<br>@BindString
+<br>@BindString(R.string.datacontrol_menu_1) String menu1; 
 
-@Onclick
-@OnClick(R.id.Txt_Market_Best) void Txt_Market_Best(){     ToastHelper.toast(getContext(), "best");}
+<br>@Onclick
+<br>@OnClick(R.id.Txt_Market_Best) void Txt_Market_Best(){     ToastHelper.toast(getContext(), "best");}
 
 로 정의?해줄 것을 다 정의 해준 후,
 
