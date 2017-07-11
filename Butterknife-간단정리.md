@@ -4,6 +4,7 @@
 
 @BindString
 @BindString(R.string.datacontrol_menu_1) String menu1; 
+
 @Onclick
 @OnClick(R.id.Txt_Market_Best) void Txt_Market_Best(){     ToastHelper.toast(getContext(), "best");}
 
