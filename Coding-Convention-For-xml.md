@@ -18,5 +18,8 @@
 
 2. XML 파일명 <br>
 예시로 들게요. 아래처럼 할게요.<br>
-maindevicemenu_adddevice_activity<br>
-패키지명(ui/main/devicemenu패키지임)_자바파일명에서Component이름뺀것_(adddevice)Component(activity)<br>
+<p>
+maindevicemenu_adddevice_activity
+
+패키지명(ui/main/devicemenu패키지임)_자바파일명에서Component이름뺀것_(adddevice)Component(activity)
+</p>
