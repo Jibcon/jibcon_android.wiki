@@ -16,7 +16,7 @@
 
 자주 쓰는 View(imageView, TextView, Button, ImageButton) 제외 풀네임 소문자<br><br>
 
-2. XML 파일명 
-예시로 들게요. 아래처럼 할게요.
-maindevicemenu_adddevice_activity
-패키지명(ui/main/devicemenu패키지임)_자바파일명에서Component이름뺀것_(adddevice)Component(activity)
+2. XML 파일명 <br>
+예시로 들게요. 아래처럼 할게요.<br>
+maindevicemenu_adddevice_activity<br>
+패키지명(ui/main/devicemenu패키지임)_자바파일명에서Component이름뺀것_(adddevice)Component(activity)<br>
